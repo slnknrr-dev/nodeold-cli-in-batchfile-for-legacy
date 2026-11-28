@@ -1,0 +1,7 @@
+{
+  "title": "nodeold",
+  "category": "Командная строка",
+  "summary": "Старые версии Node.js одним batch-файлом: версия — по имени файла, загрузка при первом запуске",
+  "platforms": ["windows-x86", "windows-x64"],
+  "description": "Положите `nodeold.cmd` рядом со старым кодом и запустите: нужный Node.js скачается при первом запуске — без установщика, без прав администратора и без изменений в системе.\n\n```bat\nnodeold app.js            :: Node.js 5.12.0 x86\nnodew7-npm install        :: npm из Node.js 13.14.0\nnode16-eslint src         :: eslint из node_modules\\.bin на Node.js 16\n```\n\nВерсия выбирается **именем файла** `node[<v>[x<arch>]|old[<bits>]][-<util>].cmd`:\n\n| имя | Node.js |\n|---|---|\n| `nodewxp`, `nodeold` | 5.12.0 — последняя для Windows XP |\n| `nodew7` | 13.14.0 — последняя для Windows 7 |\n| `nodew8` | 18.20.8 — последняя для Windows 8.1 |\n| `node<n>` | последняя `<n>.x` |\n| `node` | самая новая из уже установленных |\n\n`.msi` с nodejs.org распаковывается `msiexec /a` в `C:\\ProgramData\\nodeold.cli`, ничего не регистрируется. Зеркало и разрядность — `NODEOLD_MIRROR`, `NODEOLD_ARCH`. Работает начиная с Windows XP."
+}
